@@ -15,7 +15,7 @@
     "source": "https://github.com/oszuidwest/zw-liveblog"
   },
   "require": {
-    "php": "^8.4"
+    "php": ">=8.4"
   },
   "require-dev": {
     "phpcompatibility/phpcompatibility-wp": "^2.1",
@@ -30,6 +30,19 @@
       "dealerdirect/phpcodesniffer-composer-installer": true,
       "phpstan/extension-installer": true
     },
+    "platform": {
+      "php": "8.4.1"
+    },
     "sort-packages": true
+  },
+  "scripts": {
+    "lint": "phpcs",
+    "lint:fix": "phpcbf",
+    "stan": "phpstan analyse --memory-limit=2G",
+    "quality": [
+      "@lint",
+      "@stan"
+    ],
+    "security": "composer audit --locked --no-interaction"
   }
 }
