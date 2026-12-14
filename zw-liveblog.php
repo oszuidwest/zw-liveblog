@@ -7,7 +7,7 @@
  * Author URI: https://www.zuidwesttv.nl
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Requires at least: 7.0
+ * Requires at least: 7.2
  * Requires PHP: 8.4
  * Text Domain: zw-liveblog
  *
