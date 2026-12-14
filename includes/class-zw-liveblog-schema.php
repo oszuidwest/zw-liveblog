@@ -127,7 +127,7 @@ final class ZW_Liveblog_Schema {
 	 */
 	private function get_coverage_start( WP_Post $post, array $ids ): int {
 		$coverage_start = get_post_time( 'U', true, $post );
-		if ( false !== $coverage_start && '' !== $coverage_start ) {
+		if ( false !== $coverage_start ) {
 			return (int) $coverage_start;
 		}
 
